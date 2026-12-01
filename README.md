@@ -159,3 +159,6 @@ This library validates AWS Nitro attestations using:
 ## License
 
 Apache License 2.0 - See [LICENSE](LICENSE) file for details
+
+
+See CONTRIBUTING.md for the contributor guide.
